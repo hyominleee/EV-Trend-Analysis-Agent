@@ -1,0 +1,43 @@
+# 환경 변수 및 API 키
+.env
+.env.*
+
+# Python 가상환경
+.venv/
+venv/
+env/
+
+# Python 캐시
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# FAISS 인덱스 (용량이 크고 로컬에서 재생성 가능)
+retriever/faiss_index_*/
+
+# 자동 생성 보고서 - PDF만 제외 (Markdown 샘플은 GitHub에 포함)
+reports/*.pdf
+
+# 뉴스 API 캐시
+data/brand_trends/brand_news_cache.json
+
+# macOS 시스템 파일
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook 체크포인트
+.ipynb_checkpoints/
+
+# 빌드/배포 산출물
+dist/
+build/
+*.egg-info/

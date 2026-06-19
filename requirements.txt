@@ -1,0 +1,39 @@
+# ==========================================================
+# EV-Trend-Agent Requirements
+# ==========================================================
+
+# --- Core LangChain / LangGraph ---
+langchain
+langgraph
+langchain-community
+langchain-openai
+
+# --- Vector Store / Embedding ---
+faiss-cpu
+
+# --- Tools / Web Search / API ---
+tavily-python
+newsapi-python
+
+# --- Data Processing / Analysis ---
+pandas
+openpyxl               # Excel(xlsx) 파일 로딩용
+tqdm                   # 진행률 표시
+
+# --- Visualization ---
+matplotlib
+
+# --- Markdown / PDF Export ---
+markdown2
+fpdf
+
+# --- Environment / Configuration ---
+python-dotenv
+
+# --- Streamlit App ---
+streamlit
+
+# --- Misc / Safety ---
+unstructured            # UnstructuredPDFLoader 등 문서 파서
+unstructured[local-inference]
+pypdf                   # PDF 로더
