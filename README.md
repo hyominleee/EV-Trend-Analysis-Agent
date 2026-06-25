@@ -118,20 +118,6 @@ report_export.py → reports/ 폴더에 .md / .pdf 저장
 ```
 
 ---
-## 기술 스택
-
-| 분류 | 기술 |
-|------|------|
-| LLM 프레임워크 | LangChain, LangGraph |
-| 언어 모델 | OpenAI GPT-4o-mini |
-| 벡터 DB | FAISS (로컬) |
-| 임베딩 | text-embedding-3-small |
-| 외부 데이터 | NewsAPI, Tavily Search |
-| 시각화 | Matplotlib |
-| 웹 UI | Streamlit |
-| PDF 내보내기 | FPDF + NanumGothic |
-
----
 ## RAG 아키텍처 핵심 포인트
 
 - 5개의 분리된 FAISS 인덱스 (global / tech / korea / outlook 등) — 도메인별로 벡터 공간을 분리해 검색 정밀도를 높임
